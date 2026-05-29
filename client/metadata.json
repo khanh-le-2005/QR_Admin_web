@@ -1,0 +1,8 @@
+{
+  "name": "F&B QR Ordering Dashboard",
+  "description": "Role-based dashboard for F&B QR Ordering System. Supports Super Admin, Restaurant Owner, and Staff roles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
